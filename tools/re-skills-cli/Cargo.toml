@@ -1,0 +1,9 @@
+[package]
+name = "re-skills-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust CLI to validate and scaffold kirasync2748/re-skills workflows"
+
+[[bin]]
+name = "re-skills"
+path = "src/main.rs"
